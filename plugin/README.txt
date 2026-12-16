@@ -2,9 +2,9 @@
 Contributors: aplazame
 Tags: aplazame,woocommerce,ecommerce,payment,checkout,credit,aplazar,financiar,financiera,financiación,pago aplazado,método de pago
 Requires at least: 5.6.0
-Tested up to: 7.0.0
+Tested up to: 7.2.0
 Requires PHP: 8.0.0
-Stable tag: 5.0.0
+Stable tag: 5.1.0
 License: BSD-3-Clause
 License URI: https://github.com/aplazame/woocommerce/blob/master/LICENSE
 
@@ -76,6 +76,10 @@ Of course, simply select an *"Aplazame refund"* in the product detail.
 
 
 == Changelog ==
+
+#### [v5.1.0](https://github.com/aplazame/woocommerce/tree/v5.1.0) (2026-12-17)
+
+* [ADD] Open fee widget option.
 
 #### [v5.0.0](https://github.com/aplazame/woocommerce/tree/v5.0.0) (2026-05-28)
 

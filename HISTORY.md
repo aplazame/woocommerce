@@ -1,5 +1,9 @@
 ## Change Log
 
+#### [v5.1.0](https://github.com/aplazame/woocommerce/tree/v5.1.0) (2026-12-17)
+
+* [ADD] Open fee widget option.
+
 #### [v5.0.0](https://github.com/aplazame/woocommerce/tree/v5.0.0) (2026-05-28)
 
 * Code refactor to PHP 8.
